@@ -1,0 +1,64 @@
+﻿<Window x:Class="ConvertCSV.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ConvertCSV"
+        mc:Ignorable="d"
+        Title="Конвертор CSV файлов" Height="280" Width="600" ResizeMode="CanMinimize">
+    <StackPanel Orientation="Vertical" HorizontalAlignment="Center">
+        <StackPanel Orientation="Horizontal">
+            <StackPanel Orientation="Vertical" Margin="20">
+                <Button Content="Папка входных данных"
+                        Padding="40 20"
+                        Background="LightBlue"
+                        BorderBrush="CornflowerBlue"
+                        AllowDrop="True"
+                        DragOver="BtnIn_OnDragOver"
+                        Drop="BtnIn_OnDrop"
+                        Command="{Binding SetInputPathCommand}" />
+                <Border MaxWidth="180"
+                        ClipToBounds="True"
+                        HorizontalAlignment="Left"
+                        ToolTip="Путь входной папки"
+                        Margin="0 10">
+                    <TextBlock Text="{Binding SelectedInputFolder, Mode=OneWay}"
+                               HorizontalAlignment="Right" />
+                </Border>
+            </StackPanel>
+            <StackPanel Orientation="Vertical" Margin="20">
+                <Button Content="Папка выходных данных"
+                        Padding="40 20"
+                        Background="LightBlue"
+                        BorderBrush="CornflowerBlue"
+                        AllowDrop="True"
+                        DragOver="BtnOut_OnDragOver"
+                        Drop="BtnOut_OnDrop"
+                        Command="{Binding SetOutputPathCommand}" />
+                <Border MaxWidth="180"
+                        ClipToBounds="True"
+                        HorizontalAlignment="Left"
+                        ToolTip="Путь выходной папки"
+                        Margin="0 10">
+                    <TextBlock Text="{Binding SelectedOutputFolder, Mode=OneWay}"
+                               HorizontalAlignment="Right" />
+                </Border>
+            </StackPanel>
+        </StackPanel>
+        <Button Content="Конвертировать"
+                Height="30"
+                Margin="0 20"
+                MaxWidth="300"
+                BorderBrush="BurlyWood"
+                Background="CornflowerBlue"
+                Foreground="AliceBlue"
+                FontWeight="Bold"
+                FontSize="14" 
+                Command="{Binding ConvertCommand}"/>
+        <Label Content="*Доступно перетаскивание папок на кнопку"
+               Foreground="Gray"
+               FontSize="10"
+               Padding="0"
+               Margin="0"/>
+    </StackPanel>
+</Window>

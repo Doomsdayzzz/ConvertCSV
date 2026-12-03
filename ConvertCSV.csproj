@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net8.0-windows</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <UseWPF>true</UseWPF>
+        <LangVersion>10</LangVersion>
+        <ApplicationIcon>Resources\csv-multi-size.ico</ApplicationIcon>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="CsvHelper" Version="33.1.0" />
+      <PackageReference Include="System.Text.Encoding.CodePages" Version="11.0.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Remove="Resources\csv-multi-size.ico" />
+      <Resource Include="Resources\csv-multi-size.ico" />
+    </ItemGroup>
+
+</Project>
