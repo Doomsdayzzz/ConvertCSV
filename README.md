@@ -1,0 +1,1 @@
+![Скриншот окна](Resources/ConverterCSV.jpg)
