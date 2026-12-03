@@ -8,6 +8,16 @@
         <UseWPF>true</UseWPF>
         <LangVersion>10</LangVersion>
         <ApplicationIcon>Resources\csv-multi-size.ico</ApplicationIcon>
+
+        <!-- Режим одного файла, зависимого от установленного .NET -->
+        <PublishSingleFile>true</PublishSingleFile>
+        <SelfContained>false</SelfContained>
+        <RuntimeIdentifier>win-x86</RuntimeIdentifier>
+        <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+
+        <!-- Убираем отладочные .pdb файлы -->
+        <DebugType>None</DebugType>
+        <DebugSymbols>false</DebugSymbols>
     </PropertyGroup>
 
     <ItemGroup>

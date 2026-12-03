@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:ConvertCSV"
         mc:Ignorable="d"
-        Title="Конвертор CSV файлов" Height="280" Width="600" ResizeMode="CanMinimize">
+        Title="Конвертер CSV файлов" Height="280" Width="600" ResizeMode="CanMinimize">
     <StackPanel Orientation="Vertical" HorizontalAlignment="Center">
         <StackPanel Orientation="Horizontal">
             <StackPanel Orientation="Vertical" Margin="20">

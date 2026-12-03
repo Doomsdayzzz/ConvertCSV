@@ -16,18 +16,31 @@ public static class CsvMapper
             _ => (parts[0], parts[1], string.Join(' ', parts[2..]))
         };
     }
+    public static string FormatSnils(string snils)
+    {
+        if (string.IsNullOrWhiteSpace(snils))
+            return snils;
+
+        // Оставляем только цифры на случай, если в строке уже есть пробелы или дефисы
+        string digits = new string(snils.Where(char.IsDigit).ToArray());
+
+        if (digits.Length != 11)
+            throw new ArgumentException("СНИЛС должен состоять ровно из 11 цифр.", nameof(snils));
+
+        return $"{digits[..3]}-{digits[3..6]}-{digits[6..9]} {digits[9..]}";
+    }
 
     public static OutCSVRow Map(InCSVRow src)
     {
         var (famP, imyaP, otchP) = SplitFio(src.FioPoluchatelya);
         var (famO, imyaO, otchO) = SplitFio(src.FioLitsaOsnovaniya);
-
+        
         return new OutCSVRow
         {
             // === Прямые соответствия ===
             IDPaketa = src.VneshniyUuidPaketa ?? "",
             ReshenieIDZapisi = src.VneshniyUuidFakta ?? "",
-            ResheniePoluchatelSNILS = src.SnilsPoluchatelya ?? "",
+            ResheniePoluchatelSNILS = FormatSnils(src.SnilsPoluchatelya) ?? "",
             ReshenieKodLMSZ = src.KodLmsz ?? "",
             ReshenieRekvizityResheniyaDataResheniya = src.DataResheniya ?? "",
             ReshenieSvedeniyaONaznacheniiPeriodyNaznacheniyaDataS = src.DataNachala ?? "",
