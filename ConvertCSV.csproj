@@ -18,6 +18,8 @@
         <!-- Убираем отладочные .pdb файлы -->
         <DebugType>None</DebugType>
         <DebugSymbols>false</DebugSymbols>
+        <AssemblyVersion>1.0.1</AssemblyVersion>
+        <FileVersion>1.0.1</FileVersion>
     </PropertyGroup>
 
     <ItemGroup>

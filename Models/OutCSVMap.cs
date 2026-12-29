@@ -85,5 +85,32 @@ public sealed class OutCSVMap : ClassMap<OutCSVRow>
         Map(m => m.ReshenieSvedeniyaObIzmeneniiPeriodyRazmerNaznacheniyaEdIzmereniya).Name("Решение_СведенияОбИзменении_ПериодыРазмерНазначения_ЕдИзмерения");
         Map(m => m.ReshenieSvedeniyaObIzmeneniiPeriodyRazmerNaznacheniyaDataS).Name("Решение_СведенияОбИзменении_ПериодыРазмерНазначения_ДатаС");
         Map(m => m.ReshenieSvedeniyaObIzmeneniiPeriodyRazmerNaznacheniyaDataPo).Name("Решение_СведенияОбИзменении_ПериодыРазмерНазначения_ДатаПо");
+        Map(m => m.ReshenieSvedeniyaObIzmeneniiPeriodyRazmerNaznacheniyaDenezhnyyEkvivalent).Name("Решение_СведенияОбИзменении_ПериодыРазмерНазначения_ДенежныйЭквивалент");
+        Map(m => m.ReshenieSvedeniyaObIzmeneniiPeriodyRazmerNaznacheniyaPriznakMonetizatsii).Name("Решение_СведенияОбИзменении_ПериодыРазмерНазначения_ПризнакМонетизации");
+        Map(m => m.ReshenieSvedeniyaObIzmeneniiPeriodyRazmerNaznacheniyaKommentariy).Name("Решение_СведенияОбИзменении_ПериодыРазмерНазначения_Комментарий");
+        Map(m => m.ReshenieSvedeniyaObIzmeneniiPeriodyRazmerNaznacheniyaSoderzhanie).Name("Решение_СведенияОбИзменении_ПериодыРазмерНазначения_Содержание");
+        Map(m => m.ReshenieSvedeniyaObIzmeneniiOshibochnyePeriodyIRazmeryDataS).Name("Решение_СведенияОбИзменении_ОшибочныеПериодыИРазмеры_ДатаС");
+        Map(m => m.ReshenieSvedeniyaObIzmeneniiOshibochnyePeriodyIRazmeryDataPo).Name("Решение_СведенияОбИзменении_ОшибочныеПериодыИРазмеры_ДатаПо");
+        Map(m => m.ReshenieSvedeniyaOProdleniiIDMery).Name("Решение_СведенияОПродлении_ИДМеры");
+        Map(m => m.ReshenieSvedeniyaOProdleniiDataPo).Name("Решение_СведенияОПродлении_ДатаПо");
+        Map(m => m.ReshenieSvedeniyaOProdleniiPriznakBessrochnogoPerioda).Name("Решение_СведенияОПродлении_ПризнакБессрочногоПериода");
+        Map(m => m.ReshenieSvedeniyaObOtsutstviiResheniyaBezResheniya).Name("Решение_СведенияОбОтсутствииРешения_БезРешения");
+        Map(m => m.ReshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataDataNachalaDeystviyaES).Name("Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_ДатаНачалаДействияЭС");
+        Map(m => m.ReshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataDataOkonchaniyaDeystviyaES).Name("Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_ДатаОкончанияДействияЭС");
+        Map(m => m.ReshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataNomerKartyMIR).Name("Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_НомерКартыМИР");
+        Map(m => m.ReshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataTipCertifikata).Name("Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_ТипCертификата");
+        Map(m => m.ReshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataKodProgrammyES).Name("Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_КодПрограммыЭС");
+        Map(m => m.ReshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataKodByudzhetnoyKlassifikatsii).Name("Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_КодБюджетнойКлассификации");
+        Map(m => m.ReshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataNomerLitsevogoSchetaONMSZ).Name("Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_НомерЛицевогоСчетаОНМСЗ");
+        Map(m => m.ReshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataPredelnyyRazmerOplatyES).Name("Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_ПредельныйРазмерОплатыЭС");
+        Map(m => m.ReshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataPredelnoeKolichestvoTRU).Name("Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_ПредельноеКоличествоТРУ");
+        Map(m => m.ReshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataPerechenTRUKodTRU).Name("Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_ПереченьТРУ_КодТРУ");
+        Map(m => m.ReshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataPerechenTRUPredelnayaStoimostEdTRU).Name("Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_ПереченьТРУ_ПредельнаяСтоимостьЕдТРУ");
+        Map(m => m.ReshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataPerechenTRUKolichestvoEdTRU).Name("Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_ПереченьТРУ_КоличествоЕдТРУ");
+        Map(m => m.ReshenieSvedeniyaObElektronnykhSertifikatakhBlokirovkaSertifikataRegNomerES).Name("Решение_СведенияОбЭлектронныхСертификатах_БлокировкаСертификата_РегНомерЭС");
+        Map(m => m.ReshenieSvedeniyaObElektronnykhSertifikatakhBlokirovkaSertifikataPrichinaBlokirovkiES).Name("Решение_СведенияОбЭлектронныхСертификатах_БлокировкаСертификата_ПричинаБлокировкиЭС");
+        Map(m => m.ReshenieSvedeniyaObElektronnykhSertifikatakhIzmenenieSertifikataRegNomerES).Name("Решение_СведенияОбЭлектронныхСертификатах_ИзменениеСертификата_РегНомерЭС");
+        Map(m => m.ReshenieSvedeniyaObElektronnykhSertifikatakhIzmenenieSertifikataNomerKartyMIR).Name("Решение_СведенияОбЭлектронныхСертификатах_ИзменениеСертификата_НомерКартыМИР");
+        Map(m => m.KolichestvoZapisey).Name("КоличествоЗаписей");
     }
 }

@@ -128,4 +128,55 @@ public class OutCSV{
         "Решение_СведенияОбИзменении_ПериодыРазмерНазначения_ДатаС";
     private readonly string reshenieSvedeniyaObIzmeneniiPeriodyRazmerNaznacheniyaDataPo =
         "Решение_СведенияОбИзменении_ПериодыРазмерНазначения_ДатаПо";
+    private readonly string reshenieSvedeniyaObIzmeneniiPeriodyRazmerNaznacheniyaDenezhnyyEkvivalent =
+        "Решение_СведенияОбИзменении_ПериодыРазмерНазначения_ДенежныйЭквивалент";
+    private readonly string reshenieSvedeniyaObIzmeneniiPeriodyRazmerNaznacheniyaPriznakMonetizatsii =
+        "Решение_СведенияОбИзменении_ПериодыРазмерНазначения_ПризнакМонетизации";
+    private readonly string reshenieSvedeniyaObIzmeneniiPeriodyRazmerNaznacheniyaKommentariy =
+        "Решение_СведенияОбИзменении_ПериодыРазмерНазначения_Комментарий";
+    private readonly string reshenieSvedeniyaObIzmeneniiPeriodyRazmerNaznacheniyaSoderzhanie =
+        "Решение_СведенияОбИзменении_ПериодыРазмерНазначения_Содержание";
+    private readonly string reshenieSvedeniyaObIzmeneniiOshibochnyePeriodyIRazmeryDataS =
+        "Решение_СведенияОбИзменении_ОшибочныеПериодыИРазмеры_ДатаС";
+    private readonly string reshenieSvedeniyaObIzmeneniiOshibochnyePeriodyIRazmeryDataPo =
+        "Решение_СведенияОбИзменении_ОшибочныеПериодыИРазмеры_ДатаПо";
+    private readonly string reshenieSvedeniyaOProdleniiIDMery = "Решение_СведенияОПродлении_ИДМеры";
+    private readonly string reshenieSvedeniyaOProdleniiDataPo = "Решение_СведенияОПродлении_ДатаПо";
+    private readonly string reshenieSvedeniyaOProdleniiPriznakBessrochnogoPerioda =
+        "Решение_СведенияОПродлении_ПризнакБессрочногоПериода";
+    private readonly string reshenieSvedeniyaObOtsutstviiResheniyaBezResheniya =
+        "Решение_СведенияОбОтсутствииРешения_БезРешения";
+    private readonly string reshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataDataNachalaDeystviyaES =
+        "Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_ДатаНачалаДействияЭС";
+    private readonly string reshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataDataOkonchaniyaDeystviyaES =
+        "Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_ДатаОкончанияДействияЭС";
+    private readonly string reshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataNomerKartyMIR =
+        "Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_НомерКартыМИР";
+    private readonly string reshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataTipCertifikata =
+        "Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_ТипCертификата";
+    private readonly string reshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataKodProgrammyES =
+        "Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_КодПрограммыЭС";
+    private readonly string reshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataKodByudzhetnoyKlassifikatsii =
+        "Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_КодБюджетнойКлассификации";
+    private readonly string reshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataNomerLitsevogoSchetaONMSZ =
+        "Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_НомерЛицевогоСчетаОНМСЗ";
+    private readonly string reshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataPredelnyyRazmerOplatyES =
+        "Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_ПредельныйРазмерОплатыЭС";
+    private readonly string reshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataPredelnoeKolichestvoTRU =
+        "Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_ПредельноеКоличествоТРУ";
+    private readonly string reshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataPerechenTRUKodTRU =
+        "Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_ПереченьТРУ_КодТРУ";
+    private readonly string reshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataPerechenTRUPredelnayaStoimostEdTRU =
+        "Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_ПереченьТРУ_ПредельнаяСтоимостьЕдТРУ";
+    private readonly string reshenieSvedeniyaObElektronnykhSertifikatakhVypuskSertifikataPerechenTRUKolichestvoEdTRU =
+        "Решение_СведенияОбЭлектронныхСертификатах_ВыпускСертификата_ПереченьТРУ_КоличествоЕдТРУ";
+    private readonly string reshenieSvedeniyaObElektronnykhSertifikatakhBlokirovkaSertifikataRegNomerES =
+        "Решение_СведенияОбЭлектронныхСертификатах_БлокировкаСертификата_РегНомерЭС";
+    private readonly string reshenieSvedeniyaObElektronnykhSertifikatakhBlokirovkaSertifikataPrichinaBlokirovkiES =
+        "Решение_СведенияОбЭлектронныхСертификатах_БлокировкаСертификата_ПричинаБлокировкиЭС";
+    private readonly string reshenieSvedeniyaObElektronnykhSertifikatakhIzmenenieSertifikataRegNomerES =
+        "Решение_СведенияОбЭлектронныхСертификатах_ИзменениеСертификата_РегНомерЭС";
+    private readonly string reshenieSvedeniyaObElektronnykhSertifikatakhIzmenenieSertifikataNomerKartyMIR =
+        "Решение_СведенияОбЭлектронныхСертификатах_ИзменениеСертификата_НомерКартыМИР";
+    private readonly string kolichestvoZapisey = "КоличествоЗаписей";
 }
